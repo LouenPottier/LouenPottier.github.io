@@ -125,6 +125,36 @@
 </div>
 </article>
 
+<article class="card card-with-logo" id="batched-splineconv">
+<div><div class="card-image card-video card-image-clickable" onclick='openLightboxVideo("./videos/splineconv_rb.mp4?v=7")' title="Cliquer pour agrandir">
+<video autoplay="" loop="" muted="" playsinline="" preload="metadata" poster="./img/projets/splineconv_rb.jpg?v=7"><source src="./videos/splineconv_rb.mp4?v=7" type="video/mp4"/></video>
+</div><p class="card-caption" data-en="Rayleigh–Bénard convection seen through 16 point sensors (white squares). Top to bottom: deterministic reconstruction (SparseST transformer), generative SplineConv U-Net, CFD simulation." data-fr="Convection de Rayleigh–Bénard vue par 16 capteurs ponctuels (carrés blancs). De haut en bas : reconstruction déterministe (SparseST transformer), U-Net SplineConv génératif, simulation CFD.">Rayleigh–Bénard convection seen through 16 point sensors (white squares). Top to bottom: deterministic reconstruction (SparseST transformer), generative SplineConv U-Net, CFD simulation.</p></div>
+<div class="card-body">
+<span class="card-tag" data-en="Scientific ML · Personal project · 2026" data-fr="ML scientifique · Projet personnel · 2026">
+          Scientific ML · Personal project · 2026
+        </span>
+<h2 class="card-title" data-en="Batched SplineConv: a CUDA Kernel for Fast Convolutions on a Shared Mesh" data-fr="Batched SplineConv : un noyau CUDA de convolution sur maillage partagé">Batched SplineConv: a CUDA Kernel for Fast Convolutions on a Shared Mesh</h2>
+<ul class="tech-pills">
+<li>PyTorch</li>
+<li>CUDA</li>
+<li>Graph Neural Networks</li>
+<li>Flow Matching</li>
+</ul>
+<p class="card-desc" data-en="SplineConv is the most natural generalisation of regular-grid convolutions to arbitrary meshes, but it is slow. I implemented a version that is 5–20× faster than the PyTorch Geometric implementation when every sample of the batch shares the same mesh. The idea came from my ML4PS paper (NeurIPS 2021), which relied on SplineConv over shared meshes. In collaboration with Neural Continuity Labs, I used this implementation to train a generative SplineConv U-Net that reconstructs plausible turbulent flows from a few sensor measurements." data-fr="SplineConv est la généralisation la plus naturelle des convolutions sur grille régulière aux maillages arbitraires, mais elle est lente. J&#39;en ai implémenté une version 5 à 20× plus rapide que celle de PyTorch Geometric lorsque tous les échantillons du batch partagent le même maillage. L&#39;idée vient de mon article ML4PS (NeurIPS 2021), qui utilisait SplineConv sur des maillages partagés. En collaboration avec Neural Continuity Labs, j&#39;ai utilisé cette implémentation pour entraîner un U-Net SplineConv génératif qui reconstruit des écoulements turbulents plausibles à partir de quelques mesures de capteurs.">
+          SplineConv is the most natural generalisation of regular-grid convolutions to arbitrary meshes, but it is slow. I implemented a version that is 5–20× faster than the PyTorch Geometric implementation when every sample of the batch shares the same mesh. The idea came from my ML4PS paper (NeurIPS 2021), which relied on SplineConv over shared meshes. In collaboration with Neural Continuity Labs, I used this implementation to train a generative SplineConv U-Net that reconstructs plausible turbulent flows from a few sensor measurements.
+        </p>
+<div class="card-links">
+<a data-en="Related publication →" data-fr="Publication associée →" href="publications.html#deep-surrogate">Related publication →</a>
+<a data-en="Neural Continuity Labs website →" data-fr="Site de Neural Continuity Labs →" href="https://neuralcontinuitylabs.com/" target="_blank" rel="noopener">Neural Continuity Labs website →</a>
+<a class="code-btn" data-gh-stars="LouenPottier/batched-splineconv" href="https://github.com/LouenPottier/batched-splineconv" target="_blank" rel="noopener"><span class="c"><span data-en="Code" data-fr="Code">Code</span></span></a>
+</div></div>
+<div class="card-logo-col">
+<img alt="Neural Continuity Labs" src="./logos/neural-continuity-labs.png" loading="lazy"/>
+<img alt="Inria" src="./logos/inria.png" loading="lazy"/>
+<img alt="Université Paris-Saclay" src="./logos/parissaclay.png" loading="lazy"/>
+</div>
+</article>
+
 <article class="card card-with-logo">
 <div><div class="card-image card-image-clickable" onclick='openLightbox("./img/projets/impostral.png", "Impostral")' title="Cliquer pour agrandir">
 <img alt="Impostral" src="./img/projets/impostral.png" loading="lazy"/>
@@ -391,6 +421,7 @@ Freelance data science mission dedicated to indoor geolocation under severe nois
 </div></div>
 <div class="card-logo-col">
 <img alt="EDF" src="./logos/edf.png" loading="lazy"/>
+<img alt="Inria" src="./logos/inria.png" loading="lazy"/>
 </div>
 </article>
 
